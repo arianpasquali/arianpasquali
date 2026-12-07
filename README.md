@@ -6,7 +6,7 @@
 
 ### What I Do
 
-Currently at [Orq.ai](https://orq.ai), building tools for managing AI operations. My work spans applied research, engineering, and consulting—with deep expertise in NLP, information retrieval, and AI agents.
+Currently at [Orq.ai](https://orq.ai), building tools for managing AI operations. My work includes applied research, engineering, and consulting with deep expertise in NLP, information retrieval, and AI agents.
 
 Recent focus: routing, evaluation methodologies for LLM-based systems, and domain-specific GenAI applications.
 
@@ -14,7 +14,7 @@ Recent focus: routing, evaluation methodologies for LLM-based systems, and domai
 
 - Evaluation frameworks for LLMs and AI agents
 - Domain-specific dataset design
-- Real-world AI assistant applications
+- AI assistant applications
 
 ---
 
